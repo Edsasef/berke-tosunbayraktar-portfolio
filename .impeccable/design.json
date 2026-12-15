@@ -1,0 +1,410 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-13T09:30:00Z",
+  "title": "Design System: Berke Tosunbayraktar Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "copper-accent": {
+        "role": "primary",
+        "displayName": "Oxidized Copper",
+        "canonical": "#b54712",
+        "tonalRamp": [
+          "#361507",
+          "#5a2109",
+          "#82310d",
+          "#b54712",
+          "#d36532",
+          "#e69067",
+          "#f2bfa6",
+          "#faf0ea"
+        ]
+      },
+      "copper-hover": {
+        "role": "primary",
+        "displayName": "Kiln Copper",
+        "canonical": "#96380c",
+        "tonalRamp": [
+          "#2d1105",
+          "#4f1d07",
+          "#742b0a",
+          "#96380c",
+          "#bc5829",
+          "#d9845c",
+          "#ecc0aa",
+          "#f9efe9"
+        ]
+      },
+      "amber-on-dark": {
+        "role": "secondary",
+        "displayName": "Gallery Brass Amber",
+        "canonical": "#e69732",
+        "tonalRamp": [
+          "#362107",
+          "#5e3a0c",
+          "#8f5915",
+          "#bf7921",
+          "#e69732",
+          "#f0b667",
+          "#f7d7a8",
+          "#fcf4e8"
+        ]
+      },
+      "stone-ground": {
+        "role": "neutral",
+        "displayName": "Gallery Limestone",
+        "canonical": "#efeae0",
+        "tonalRamp": [
+          "#282520",
+          "#47423a",
+          "#6b655a",
+          "#918a7c",
+          "#b7b0a2",
+          "#d6cfc2",
+          "#efeae0",
+          "#f9f7f2"
+        ]
+      },
+      "stone-surface": {
+        "role": "neutral",
+        "displayName": "Honed Travertine",
+        "canonical": "#f7f3ec",
+        "tonalRamp": [
+          "#292622",
+          "#49443d",
+          "#6e685e",
+          "#968f83",
+          "#bdb6aa",
+          "#ded8cd",
+          "#f0ebe1",
+          "#f7f3ec"
+        ]
+      },
+      "stone-warm": {
+        "role": "neutral",
+        "displayName": "Warm Limestone Inset",
+        "canonical": "#e4dccd",
+        "tonalRamp": [
+          "#29251e",
+          "#494237",
+          "#6d6454",
+          "#948976",
+          "#b9ae9b",
+          "#d4cab8",
+          "#e4dccd",
+          "#f7f4ee"
+        ]
+      },
+      "oak-rule": {
+        "role": "neutral",
+        "displayName": "Warm Oak Rule",
+        "canonical": "#cfc2af",
+        "tonalRamp": [
+          "#2b251d",
+          "#4d4336",
+          "#726553",
+          "#998a75",
+          "#b8a994",
+          "#cfc2af",
+          "#e5ddd0",
+          "#f7f4ef"
+        ]
+      },
+      "obsidian": {
+        "role": "neutral",
+        "displayName": "Architectural Obsidian",
+        "canonical": "#151412",
+        "tonalRamp": [
+          "#151412",
+          "#292724",
+          "#46433e",
+          "#68645d",
+          "#8e8a82",
+          "#b5b1aa",
+          "#dad7d2",
+          "#f4f3f1"
+        ]
+      },
+      "obsidian-elevated": {
+        "role": "neutral",
+        "displayName": "Elevated Obsidian",
+        "canonical": "#1f1d1a",
+        "tonalRamp": [
+          "#1f1d1a",
+          "#34312c",
+          "#524d46",
+          "#746e65",
+          "#989288",
+          "#bdb8b0",
+          "#dfdcd7",
+          "#f5f4f2"
+        ]
+      },
+      "obsidian-border": {
+        "role": "neutral",
+        "displayName": "Obsidian Hairline",
+        "canonical": "#332f2a",
+        "tonalRamp": [
+          "#221f1c",
+          "#332f2a",
+          "#504a42",
+          "#736b61",
+          "#978f84",
+          "#bcb5ab",
+          "#dfdad3",
+          "#f5f3f0"
+        ]
+      },
+      "ink-secondary": {
+        "role": "neutral",
+        "displayName": "Warm Slate Ink",
+        "canonical": "#534c43",
+        "tonalRamp": [
+          "#24211c",
+          "#3c3730",
+          "#534c43",
+          "#746c61",
+          "#999084",
+          "#beb6ab",
+          "#e0dad2",
+          "#f6f4f0"
+        ]
+      },
+      "ink-on-dark": {
+        "role": "neutral",
+        "displayName": "Chalk Ink",
+        "canonical": "#f5f0e8",
+        "tonalRamp": [
+          "#282520",
+          "#48433b",
+          "#6d665b",
+          "#958d80",
+          "#bcb4a7",
+          "#dcd6cb",
+          "#efeae1",
+          "#f5f0e8"
+        ]
+      },
+      "ink-on-dark-muted": {
+        "role": "neutral",
+        "displayName": "Stone-Muted Dark Ink",
+        "canonical": "#bcb2a4",
+        "tonalRamp": [
+          "#292520",
+          "#4a443b",
+          "#6e665a",
+          "#948b7d",
+          "#bcb2a4",
+          "#d5cdc2",
+          "#eae5dd",
+          "#f7f5f2"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Reserved exclusively for Berke's hero heading (Berke Tosunbayraktar), poised beside the framed 4:5 portrait."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Major section headers across both the obsidian projects plinth and warm limestone editorial bands."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Live project plate titles (Aşgarya Yazılım, FİGÜRBaz) and the direct contact email display."
+      },
+      "subhead": {
+        "displayName": "Subhead",
+        "purpose": "Structural titles inside cards and plates: internship date readout, skills heading, live rail titles, and brand wordmark."
+      },
+      "body-lead": {
+        "displayName": "Body Lead",
+        "purpose": "Introductory role descriptor in the hero and contact section lead copy."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Project summaries, highlight items, architecture notes, and technical focus lists with tabular numerals."
+      },
+      "ui": {
+        "displayName": "UI Control",
+        "purpose": "Primary, outlined, and copper buttons, header navigation anchors, view switcher pills, and footer links."
+      },
+      "label-mono": {
+        "displayName": "Label Mono",
+        "purpose": "Verifiable technical metadata: uppercase field labels, live Vercel hostnames, stack chips, locale toggle, and footer dates."
+      }
+    },
+    "shadows": [
+      {
+        "name": "toast-lift",
+        "value": "0 12px 28px rgba(21, 20, 18, 0.25)",
+        "purpose": "Sole ambient shadow in the system, applied beneath fixed bottom-right confirmation toasts across light and dark bands."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Primary architectural deceleration curve shared by all interactive hovers, color shifts, reveals, and plate elevations."
+      },
+      {
+        "name": "duration-fast",
+        "value": "150ms",
+        "purpose": "Rapid micro-transitions for domain links and profile slot row inversions."
+      },
+      {
+        "name": "duration-standard",
+        "value": "160ms",
+        "purpose": "Default button fill, border highlight, nav hover, and segmented view switcher transitions."
+      },
+      {
+        "name": "duration-lift",
+        "value": "220ms",
+        "purpose": "Subtle -2px to -3px vertical elevation and border highlight on live rail cards and project browser frames."
+      },
+      {
+        "name": "plate-reveal",
+        "value": "240ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Subtle 5px upward fade-in (@keyframes plateReveal) on .plate-detail-body when switching between Live Preview highlights and Architecture notes."
+      },
+      {
+        "name": "duration-media",
+        "value": "360ms",
+        "purpose": "Measured 1.02x preview scale reveal inside hovered project browser frames."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0.01ms",
+        "purpose": "Global prefers-reduced-motion safeguard collapsing all transition/animation durations and smooth scroll."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet",
+        "value": "980px"
+      },
+      {
+        "name": "mobile",
+        "value": "680px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Obsidian Primary Button",
+      "kind": "button",
+      "refersTo": "button-obsidian",
+      "description": "Primary architectural button for one-click email copy, flipping to oxidized copper on copied confirmation.",
+      "html": "<div class=\"ds-btn-group\"><button type=\"button\" class=\"ds-btn-obsidian\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 16 16\" fill=\"none\" aria-hidden=\"true\"><rect x=\"5\" y=\"5\" width=\"8\" height=\"9\" rx=\"1\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M3 11V3.5A1.5 1.5 0 0 1 4.5 2H11\" stroke=\"currentColor\" stroke-width=\"1.4\"/></svg><span>berketbayraktar@gmail.com</span></button><button type=\"button\" class=\"ds-btn-obsidian\" data-copied=\"true\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 16 16\" fill=\"none\" aria-hidden=\"true\"><path d=\"M3 8.5L6.5 12L13 4.5\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"square\"/></svg><span>E-posta Kopyalandı</span></button></div>",
+      "css": ".ds-btn-group { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; } .ds-btn-obsidian { display: inline-flex; align-items: center; gap: 8px; background-color: #151412; color: #f7f3ec; border: 1.5px solid #151412; border-radius: 8px; padding: 12px 20px; font-family: 'Public Sans', sans-serif; font-size: 0.92rem; font-weight: 600; cursor: pointer; transition: background-color 160ms cubic-bezier(0.16, 1, 0.3, 1), border-color 160ms cubic-bezier(0.16, 1, 0.3, 1), transform 120ms ease; } .ds-btn-obsidian:hover { background-color: #2b2824; border-color: #2b2824; } .ds-btn-obsidian:active { transform: translateY(1px); } .ds-btn-obsidian:focus-visible { outline: 2.5px solid #b54712; outline-offset: 2px; } .ds-btn-obsidian[data-copied='true'] { background-color: #b54712; border-color: #b54712; color: #ffffff; }"
+    },
+    {
+      "name": "Copper Accent Button",
+      "kind": "button",
+      "refersTo": "button-copper",
+      "description": "High-priority oxidized copper CTA for opening live Vercel deployments and downloading Berke's CV.",
+      "html": "<button type=\"button\" class=\"ds-btn-copper\"><span>Canlı Siteyi Aç</span><svg width=\"14\" height=\"14\" viewBox=\"0 0 16 16\" fill=\"none\" aria-hidden=\"true\"><path d=\"M6 3h7v7M13 3L6.5 9.5\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"square\"/><path d=\"M11 9.5V13H3V5h3.5\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"square\"/></svg></button>",
+      "css": ".ds-btn-copper { display: inline-flex; align-items: center; gap: 8px; background-color: #b54712; color: #ffffff; border: 1.5px solid #b54712; border-radius: 8px; padding: 12px 20px; font-family: 'Public Sans', sans-serif; font-size: 0.92rem; font-weight: 600; cursor: pointer; transition: background-color 160ms cubic-bezier(0.16, 1, 0.3, 1), border-color 160ms cubic-bezier(0.16, 1, 0.3, 1), transform 120ms ease; } .ds-btn-copper:hover { background-color: #96380c; border-color: #96380c; } .ds-btn-copper:active { transform: translateY(1px); } .ds-btn-copper:focus-visible { outline: 2.5px solid #e69732; outline-offset: 2px; }"
+    },
+    {
+      "name": "Outlined Obsidian Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Architectural secondary action that inverts cleanly to solid obsidian with travertine ink on hover.",
+      "html": "<button type=\"button\" class=\"ds-btn-outline\"><span>CV İndir</span><svg width=\"14\" height=\"14\" viewBox=\"0 0 16 16\" fill=\"none\" aria-hidden=\"true\"><path d=\"M8 3v10M4.5 9.5L8 13l3.5-3.5\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"square\"/></svg></button>",
+      "css": ".ds-btn-outline { display: inline-flex; align-items: center; gap: 8px; background-color: transparent; color: #151412; border: 1.5px solid #151412; border-radius: 8px; padding: 12px 18px; font-family: 'Public Sans', sans-serif; font-size: 0.92rem; font-weight: 600; cursor: pointer; transition: background-color 160ms cubic-bezier(0.16, 1, 0.3, 1), color 160ms cubic-bezier(0.16, 1, 0.3, 1), transform 120ms ease; } .ds-btn-outline:hover { background-color: #151412; color: #f7f3ec; } .ds-btn-outline:active { transform: translateY(1px); } .ds-btn-outline:focus-visible { outline: 2.5px solid #b54712; outline-offset: 2px; }"
+    },
+    {
+      "name": "Sticky Architectural Header",
+      "kind": "nav",
+      "refersTo": "lang-toggle",
+      "description": "Solid limestone navigation bar with BT obsidian monogram, section anchors, high-contrast TR/EN pill toggle, and CV download pill.",
+      "html": "<header class=\"ds-header\"><a href=\"#top\" class=\"ds-brand\"><span class=\"ds-monogram\">BT</span><span>Berke Tosunbayraktar</span></a><nav class=\"ds-nav\" aria-label=\"Primary\"><a href=\"#projeler\">Projeler</a><a href=\"#hakkinda\">Hakkında</a><a href=\"#iletisim\">İletişim</a></nav><div class=\"ds-header-actions\"><button type=\"button\" class=\"ds-lang-toggle\"><span data-active=\"true\">TR</span><span class=\"ds-lang-sep\">/</span><span data-active=\"false\">EN</span></button><button type=\"button\" class=\"ds-header-cv\"><span>CV İndir</span><svg width=\"13\" height=\"13\" viewBox=\"0 0 16 16\" fill=\"none\" aria-hidden=\"true\"><path d=\"M8 3v10M4.5 9.5L8 13l3.5-3.5\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"square\"/></svg></button></div></header>",
+      "css": ".ds-header { height: 68px; padding: 0 24px; display: flex; align-items: center; justify-content: space-between; gap: 20px; background-color: #efeae0; border-bottom: 1px solid #cfc2af; font-family: 'Public Sans', sans-serif; color: #151412; } .ds-brand { display: inline-flex; align-items: center; gap: 11px; font-family: 'Bricolage Grotesque', 'Public Sans', sans-serif; font-weight: 700; font-size: 0.98rem; letter-spacing: -0.01em; color: #151412; text-decoration: none; } .ds-monogram { width: 32px; height: 32px; border-radius: 6px; background-color: #151412; color: #f7f3ec; font-size: 0.85rem; font-weight: 700; letter-spacing: 0.04em; display: inline-flex; align-items: center; justify-content: center; } .ds-nav { display: inline-flex; align-items: center; gap: 28px; font-size: 0.92rem; font-weight: 600; color: #534c43; } .ds-nav a { color: inherit; text-decoration: none; padding: 4px 0; transition: color 160ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-nav a:hover { color: #151412; text-decoration: underline; text-underline-offset: 0.24em; } .ds-nav a:focus-visible, .ds-brand:focus-visible, .ds-lang-toggle:focus-visible, .ds-header-cv:focus-visible { outline: 2.5px solid #b54712; outline-offset: 2px; } .ds-header-actions { display: inline-flex; align-items: center; gap: 10px; } .ds-lang-toggle { display: inline-flex; align-items: center; gap: 4px; background-color: #f7f3ec; color: #151412; border: 1px solid #cfc2af; border-radius: 999px; padding: 6px 12px; font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; font-weight: 600; cursor: pointer; transition: border-color 160ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-lang-toggle:hover { border-color: #151412; } .ds-lang-toggle:active { transform: translateY(1px); } .ds-lang-toggle span { color: #534c43; } .ds-lang-toggle span[data-active='true'] { color: #b54712; font-weight: 700; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 2px; } .ds-lang-sep { color: #cfc2af; text-decoration: none; } .ds-header-cv { display: inline-flex; align-items: center; gap: 6px; background-color: #151412; color: #f7f3ec; border: 1px solid #151412; border-radius: 999px; padding: 7px 14px; font-family: 'Public Sans', sans-serif; font-size: 0.84rem; font-weight: 600; cursor: pointer; transition: background-color 160ms cubic-bezier(0.16, 1, 0.3, 1), border-color 160ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-header-cv:hover { background-color: #b54712; border-color: #b54712; } .ds-header-cv:active { transform: translateY(1px); }"
+    },
+    {
+      "name": "Project Mode View Switcher",
+      "kind": "nav",
+      "refersTo": "view-switcher",
+      "description": "Dark-plinth pill segmented toggle switching project plates between Live Preview highlights and Architecture notes.",
+      "html": "<div class=\"ds-plinth-stage\"><div class=\"ds-view-switcher\" role=\"group\" aria-label=\"Proje görünüm modu\"><button type=\"button\" class=\"ds-view-btn\" aria-pressed=\"true\">Canlı Önizleme</button><button type=\"button\" class=\"ds-view-btn\" aria-pressed=\"false\">Mimari Notlar</button></div></div>",
+      "css": ".ds-plinth-stage { display: inline-flex; padding: 16px 20px; background-color: #151412; border-radius: 10px; } .ds-view-switcher { display: inline-flex; padding: 4px; border: 1px solid #332f2a; border-radius: 999px; background-color: #1f1d1a; } .ds-view-btn { border: none; background: transparent; color: #bcb2a4; font-family: 'Public Sans', sans-serif; font-size: 0.84rem; font-weight: 600; padding: 8px 16px; border-radius: 999px; cursor: pointer; transition: background-color 160ms cubic-bezier(0.16, 1, 0.3, 1), color 160ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-view-btn:hover { color: #f5f0e8; } .ds-view-btn[aria-pressed='true'] { background-color: #f7f3ec; color: #151412; } .ds-view-btn:active { transform: scale(0.98); } .ds-view-btn:focus-visible { outline: 2.5px solid #e69732; outline-offset: 2px; }"
+    },
+    {
+      "name": "Stack Metadata Chip",
+      "kind": "chip",
+      "refersTo": "stack-chip",
+      "description": "Compact JetBrains Mono technology chip rendered on the elevated obsidian surface inside project plates.",
+      "html": "<div class=\"ds-chip-stage\"><span class=\"ds-chip\">HTML5</span><span class=\"ds-chip\">CSS3</span><span class=\"ds-chip\">JavaScript</span><span class=\"ds-chip\">Responsive UI</span><span class=\"ds-chip\">Vercel</span></div>",
+      "css": ".ds-chip-stage { display: inline-flex; flex-wrap: wrap; gap: 8px; padding: 16px 20px; background-color: #151412; border-radius: 10px; } .ds-chip { font-family: 'JetBrains Mono', monospace; font-size: 0.76rem; color: #f5f0e8; background-color: #1f1d1a; border: 1px solid #332f2a; border-radius: 6px; padding: 4px 10px; transition: border-color 150ms cubic-bezier(0.16, 1, 0.3, 1), color 150ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-chip:hover { border-color: #e69732; color: #e69732; }"
+    },
+    {
+      "name": "Internship Date Plate",
+      "kind": "custom",
+      "refersTo": "internship-plate",
+      "description": "Signature split travertine specification plate pairing the copper status beacon and İME internship dates with university credentials.",
+      "html": "<div class=\"ds-plate\"><div class=\"ds-plate-cell\"><span class=\"ds-meta-label\">İME STAJ TARİHİ</span><strong class=\"ds-plate-date\"><span class=\"ds-beacon\" aria-hidden=\"true\"></span>15 Şubat – 11 Haziran 2027</strong></div><div class=\"ds-plate-cell\"><span class=\"ds-meta-label\">EĞİTİM</span><span class=\"ds-plate-school\">Manisa Celal Bayar Üniversitesi — Kula MYO</span></div></div>",
+      "css": ".ds-plate { display: grid; grid-template-columns: 1fr 1.15fr; border: 1px solid #cfc2af; border-radius: 10px; background-color: #f7f3ec; overflow: hidden; max-width: 620px; font-family: 'Public Sans', sans-serif; font-variant-numeric: tabular-nums; } .ds-plate-cell { padding: 16px 20px; display: flex; flex-direction: column; gap: 6px; } .ds-plate-cell:first-child { border-right: 1px solid #cfc2af; } .ds-meta-label { font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: #534c43; } .ds-plate-date { display: inline-flex; align-items: center; gap: 9px; font-family: 'Bricolage Grotesque', 'Public Sans', sans-serif; font-size: 1.06rem; font-weight: 700; color: #151412; } .ds-beacon { width: 9px; height: 9px; border-radius: 50%; background-color: #b54712; flex-shrink: 0; } .ds-plate-school { font-size: 0.94rem; font-weight: 600; color: #151412; line-height: 1.35; }"
+    },
+    {
+      "name": "Live Project Plinth Card",
+      "kind": "card",
+      "refersTo": "project-plate-frame",
+      "description": "Signature obsidian browser frame and exhibition metadata pairing dark-UI live deployments with brass-amber accents.",
+      "html": "<article class=\"ds-project-card\"><a href=\"#projeler\" class=\"ds-browser-frame\"><div class=\"ds-chrome-bar\"><span class=\"ds-dot\" aria-hidden=\"true\"></span><span class=\"ds-url\">asgaryayazilim.vercel.app</span><svg width=\"13\" height=\"13\" viewBox=\"0 0 16 16\" fill=\"none\" class=\"ds-ext\" aria-hidden=\"true\"><path d=\"M6 3h7v7M13 3L6.5 9.5\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"square\"/><path d=\"M11 9.5V13H3V5h3.5\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"square\"/></svg></div><div class=\"ds-viewport\"><svg viewBox=\"0 0 320 180\" width=\"100%\" height=\"100%\" aria-hidden=\"true\"><rect width=\"320\" height=\"180\" fill=\"#0b0b0a\"/><rect x=\"20\" y=\"22\" width=\"92\" height=\"10\" rx=\"2\" fill=\"#ff6b00\"/><rect x=\"20\" y=\"44\" width=\"190\" height=\"18\" rx=\"3\" fill=\"#f5f0e8\"/><rect x=\"20\" y=\"72\" width=\"240\" height=\"8\" rx=\"2\" fill=\"#534c43\"/><rect x=\"20\" y=\"100\" width=\"84\" height=\"56\" rx=\"6\" fill=\"#1f1d1a\" stroke=\"#332f2a\"/><rect x=\"116\" y=\"100\" width=\"84\" height=\"56\" rx=\"6\" fill=\"#1f1d1a\" stroke=\"#332f2a\"/><rect x=\"212\" y=\"100\" width=\"84\" height=\"56\" rx=\"6\" fill=\"#1f1d1a\" stroke=\"#332f2a\"/></svg></div></a><div class=\"ds-project-meta\"><span class=\"ds-project-cat\">Dijital Ajans Web Sitesi</span><h3 class=\"ds-project-title\">Aşgarya Yazılım</h3><p class=\"ds-project-summary\">Kurumsal yazılım ve dijital ajans vitrini. Karanlık zemin ve yüksek kontrastlı turuncu vurgu diliyle hizmet bölümlerini sunar.</p></div></article>",
+      "css": ".ds-project-card { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 24px; align-items: center; padding: 24px; background-color: #151412; border-top: 3px solid #b54712; border-radius: 12px; color: #f5f0e8; font-family: 'Public Sans', sans-serif; max-width: 720px; } .ds-browser-frame { display: block; border: 1px solid #332f2a; border-radius: 12px; overflow: hidden; background-color: #0b0b0a; text-decoration: none; transition: border-color 200ms cubic-bezier(0.16, 1, 0.3, 1), transform 220ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-browser-frame:hover { border-color: #e69732; transform: translateY(-3px); } .ds-browser-frame:active { transform: translateY(-1px); } .ds-browser-frame:focus-visible { outline: 2.5px solid #e69732; outline-offset: 2px; } .ds-chrome-bar { display: flex; align-items: center; gap: 10px; padding: 10px 14px; background-color: #1f1d1a; border-bottom: 1px solid #332f2a; } .ds-dot { width: 9px; height: 9px; border-radius: 50%; background-color: #ff6b00; flex-shrink: 0; } .ds-url { font-family: 'JetBrains Mono', monospace; font-size: 0.76rem; color: #bcb2a4; flex: 1; } .ds-ext { color: #bcb2a4; } .ds-viewport { aspect-ratio: 16 / 10; background-color: #090908; display: block; } .ds-project-meta { display: flex; flex-direction: column; gap: 10px; } .ds-project-cat { font-family: 'JetBrains Mono', monospace; font-size: 0.76rem; font-weight: 500; color: #e69732; } .ds-project-title { margin: 0; font-family: 'Bricolage Grotesque', 'Public Sans', sans-serif; font-size: 1.5rem; font-weight: 700; letter-spacing: -0.02em; color: #f5f0e8; line-height: 1.1; } .ds-project-summary { margin: 0; font-size: 0.92rem; line-height: 1.6; color: #bcb2a4; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Architectural Gallery Wall & Exhibition Plinth",
+    "overview": "This design system treats Berke Tosunbayraktar's single-page portfolio like a sunlit contemporary gallery paired with a dark museum plinth. Every surface and material cue is drawn directly from Berke's studio portrait: warm limestone walls (`#efeae0`), honed travertine cards (`#f7f3ec`), brushed warm-oak hairline dividers (`#cfc2af`), and deep obsidian ink (`#151412`). Rather than burying the developer behind abstract gradients or generic dark-neon tropes, the warm daylight canvas frames Berke's portrait, university credentials, and İME internship dates with calm editorial precision.\n\nWhen the page transitions to live deployed software, the architecture deliberately shifts onto a full-bleed obsidian exhibition plinth (`#151412`) capped by a 3px oxidized copper threshold (`#b54712`). Because Berke's deployed projects (**Aşgarya Yazılım** and **FİGÜRBaz**) are dark-interface web applications, mounting them inside obsidian browser frames prevents jarring white-box edges and turns each deployment into an illuminated plate that reviewers can inspect or open live in one click.\n\nThe system actively rejects oversized full-width billboard hero banners, neon cyber gradients, decorative glassmorphic blobs, and unverified vanity metrics. Every visual element earns its footprint through legibility, disciplined bilingual parity (`TR` / `EN`), and frictionless handoff for hiring leads and internship coordinators.",
+    "keyCharacteristics": [
+      "Portrait-harmonized warm limestone ground paired with honed travertine surfaces and warm oak hairlines",
+      "Full-bleed obsidian exhibition plinth (`#151412`) isolating dark-UI live project screenshots with high-contrast amber and chalk metadata",
+      "Disciplined, proportionate display typography (`Bricolage Grotesque`) balanced against crisp `Public Sans` prose and `JetBrains Mono` provenance labels",
+      "Hairline-driven structural hierarchy with strictly controlled ambient elevation limited to floating toast notifications",
+      "Instant hiring actions surfaced from the first viewport through sticky navigation, one-click email copy, CV download, and live project rails"
+    ],
+    "rules": [
+      {
+        "name": "The Limestone & Obsidian Split Rule",
+        "body": "Light editorial sections (hero, education, contact) sit exclusively on warm gallery limestone (`#efeae0`) with travertine plates (`#f7f3ec`) and warm oak rules (`#cfc2af`), while live deployed projects and the closing footer anchor onto a deep obsidian exhibition plinth (`#151412`) separated by a crisp 3px oxidized copper cornice (`#b54712`). Never mix dark cards directly onto limestone or float limestone cards inside the dark plinth except as the active segmented toggle pill.",
+        "section": "colors"
+      },
+      {
+        "name": "The Single-Copper Beacon Rule",
+        "body": "Oxidized copper (`#b54712` on light surfaces) and gallery brass amber (`#e69732` on dark obsidian) serve strictly as directional signals: active state indicators, live domain links, the internship status beacon, focus rings, and primary deployment CTAs. Never flood full-bleed backgrounds or decorative illustrations with accent fills.",
+        "section": "colors"
+      },
+      {
+        "name": "The Poised Portrait Scale Rule",
+        "body": "Display headings (`Bricolage Grotesque`) stay disciplined and proportionate (`clamp(2.15rem, 3.8vw, 3.35rem)` at `1.04` line-height and `-0.025em` tracking) so Berke's name shares visual equilibrium with his framed portrait and İME internship plate rather than shouting across the viewport as an oversized billboard banner.",
+        "section": "typography"
+      },
+      {
+        "name": "The Monospace Provenance Rule",
+        "body": "Reserve `JetBrains Mono` (`0.74rem`–`0.80rem`, `0.06em` tracking on uppercase labels) strictly for verifiable metadata: uppercase field labels, live Vercel hostnames, stack chips, locale indicators, and footer internship dates. Prose and narrative copy always remain in `Public Sans` with tabular numerals enabled.",
+        "section": "typography"
+      },
+      {
+        "name": "The Architectural Plinth Rule",
+        "body": "Communicate hierarchy through material contrast and crisp architectural borders (`1px` `#cfc2af` on limestone, `1px` `#332f2a` on obsidian, and `1.5px` `#151412` on focal frames and boards) rather than drop shadows or frosted-glass blur. Across the entire interface, only the ephemeral confirmation toast (`0 12px 28px rgba(21, 20, 18, 0.25)`) casts an ambient shadow.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep light editorial bands grounded in warm gallery limestone (`#efeae0`) with travertine surfaces (`#f7f3ec`) and warm oak `1px` rules (`#cfc2af`) so every section stays harmonized with Berke's portrait.",
+      "Do house dark-UI live project screenshots exclusively on the full-bleed obsidian plinth (`#151412`) with `#1f1d1a` chrome bars and `#e69732` brass-amber highlights.",
+      "Do preserve `Bricolage Grotesque` at disciplined, proportionate scale (`clamp(2.15rem, 3.8vw, 3.35rem)` max for H1) with `Public Sans` tabular numerals (`tnum`) for body copy and `JetBrains Mono` strictly for domains, dates, stack chips, and uppercase field labels.",
+      "Do maintain complete `TR` / `EN` bilingual content parity across all visible labels, aria-labels, alt text, toast messages, and document titles.",
+      "Do honor `@media (prefers-reduced-motion: reduce)` by collapsing all `cubic-bezier(0.16, 1, 0.3, 1)` transitions and smooth scrolling to `0.01ms` / `auto`, and keep the `2.5px` oxidized copper `:focus-visible` ring on every interactive control."
+    ],
+    "donts": [
+      "Don't inflate the hero name into an oversized full-width billboard headline or reintroduce generic marketing tagline slogans beneath Berke's name.",
+      "Don't apply drop shadows or `backdrop-filter` blur to cards, headers, portrait frames, buttons, internship plates, or chips—reserve ambient shadow exclusively for the floating confirmation toast.",
+      "Don't replace oxidized copper (`#b54712`) or gallery brass amber (`#e69732`) with neon gradients, purple glow washes, or pure black `#000000` / stark white `#ffffff` page backgrounds.",
+      "Don't use oxidized copper (`#b54712`) for small text on dark `#151412` obsidian surfaces; always switch to gallery brass amber (`#e69732`) on dark grounds to maintain crisp contrast.",
+      "Don't add fabricated client metrics, star ratings, placeholder case studies, or stock imagery that dilutes the direct proof of **Aşgarya Yazılım** and **FİGÜRBaz**."
+    ]
+  }
+}
