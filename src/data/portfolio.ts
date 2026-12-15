@@ -209,11 +209,11 @@ export const PORTFOLIO_DATA: ProfileData = {
     {
       id: 'bisweat',
       title: 'BiSweat',
-      url: 'https://github.com/Edsasef/BiSweat',
-      domain: 'github.com/Edsasef/BiSweat',
+      url: 'https://bisweat.onrender.com',
+      domain: 'bisweat.onrender.com',
       ctaLabel: {
-        tr: 'GitHub Deposunu Aç',
-        en: 'Open GitHub Repo',
+        tr: 'Canlı Siteyi Aç',
+        en: 'Open Live Site',
       },
       category: {
         tr: 'Spor Sweatshirt Tasarım & E-Ticaret Platformu',

@@ -43,7 +43,7 @@ Opened on desktop monitors, tablets, and mobile phones. Supports both Turkish (`
 - Personal portrait photograph supplied by Berke: `public/images/berke-portrait.jpg`.
 - Live deployed project 1: **Aşgarya Yazılım** — `https://asgaryayazilim.vercel.app` (`public/images/asgarya-preview.png`).
 - Live deployed project 2: **FİGÜRBaz** — `https://figurbaz.vercel.app` (`public/images/figurbaz-preview.png`).
-- Full-stack project 3: **BiSweat** — `https://github.com/Edsasef/BiSweat` (ASP.NET Core 10 MVC + SQLite sports sweatshirt design & e-commerce platform, screenshot at `public/images/bisweat-preview.png`).
+- Full-stack project 3: **BiSweat** — `https://bisweat.onrender.com` (ASP.NET Core 10 MVC + SQLite sports sweatshirt design & e-commerce platform, repo `https://github.com/Edsasef/BiSweat`, screenshot at `public/images/bisweat-preview.png`).
 - GitHub/LinkedIn URLs and `public/cv.berke.tosunbayraktar.pdf` remain ready-to-wire slots in `src/data/portfolio.ts`.
 
 ## Product Principles

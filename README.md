@@ -7,7 +7,7 @@ React, TypeScript ve Vite ile geliştirilmiş, Türkçe / İngilizce (TR/EN) çi
 - **Projeler:**
   - **Aşgarya Yazılım** — https://asgaryayazilim.vercel.app
   - **FİGÜRBaz** — https://figurbaz.vercel.app
-  - **BiSweat** — https://github.com/Edsasef/BiSweat
+  - **BiSweat** — https://bisweat.onrender.com
 - **Özellikler:**
   - Çift dilli `TR / EN` geçişi
   - Projeler için `Canlı Önizleme / Mimari Notlar` görünüm anahtarı
