@@ -51,15 +51,17 @@ export interface ProfileData {
  * Tek merkezli portföy veri dosyası.
  * Projeler, eğitim, profil bağlantıları ve CV yolu buradan yönetilir.
  */
+const BASE_URL = import.meta.env.BASE_URL;
+
 export const PORTFOLIO_DATA: ProfileData = {
   fullName: 'Berke Tosunbayraktar',
-  portraitPath: '/images/berke-portrait.jpg',
+  portraitPath: `${BASE_URL}images/berke-portrait.jpg`,
   portraitAlt: {
     tr: 'Berke Tosunbayraktar portre fotoğrafı',
     en: 'Portrait photograph of Berke Tosunbayraktar',
   },
   email: 'berketbayraktar@gmail.com',
-  cvPath: '/cv.berke.tosunbayraktar.pdf',
+  cvPath: `${BASE_URL}cv.berke.tosunbayraktar.pdf`,
   cvFileName: 'cv.berke.tosunbayraktar.pdf',
   cvReady: false, // public/cv.berke.tosunbayraktar.pdf eklendiğinde true yapın
   githubUrl: '',
@@ -131,7 +133,7 @@ export const PORTFOLIO_DATA: ProfileData = {
         tr: 'Dijital Ajans Web Sitesi',
         en: 'Digital Agency Website',
       },
-      previewImage: '/images/asgarya-preview.png',
+      previewImage: `${BASE_URL}images/asgarya-preview.png`,
       previewAlt: {
         tr: 'Aşgarya Yazılım canlı web sitesi ekran görüntüsü',
         en: 'Live screenshot of Aşgarya Yazılım website',
@@ -174,7 +176,7 @@ export const PORTFOLIO_DATA: ProfileData = {
         tr: 'Koleksiyon Figür E-Ticaret Vitrini',
         en: 'Collectible Figure E-Commerce Storefront',
       },
-      previewImage: '/images/figurbaz-preview.png',
+      previewImage: `${BASE_URL}images/figurbaz-preview.png`,
       previewAlt: {
         tr: 'FİGÜRBaz canlı web sitesi ekran görüntüsü',
         en: 'Live screenshot of FİGÜRBaz storefront',
@@ -217,7 +219,7 @@ export const PORTFOLIO_DATA: ProfileData = {
         tr: 'Spor Sweatshirt Tasarım & E-Ticaret Platformu',
         en: 'Sports Sweatshirt Design & E-Commerce Platform',
       },
-      previewImage: '/images/bisweat-preview.png',
+      previewImage: `${BASE_URL}images/bisweat-preview.png`,
       previewAlt: {
         tr: 'BiSweat sweatshirt koleksiyonu ve çoklu filtreleme arayüzü ekran görüntüsü',
         en: 'Screenshot of BiSweat sweatshirt collection and multi-filter storefront',
